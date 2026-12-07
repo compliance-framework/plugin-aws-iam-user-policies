@@ -1,0 +1,7 @@
+{
+  "max_credential_unused_days": 45,
+  "max_access_key_age_days": 90,
+  "max_active_access_keys": 1,
+  "direct_policy_exempt_users": [],
+  "required_user_tags": ["Owner"]
+}
